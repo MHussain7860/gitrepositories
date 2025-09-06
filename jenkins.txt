@@ -1,0 +1,7 @@
+This is jenkins file
+
+stage 1 
+adding git repository
+stage 2 
+mvn clean
+
