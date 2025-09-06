@@ -4,4 +4,8 @@ stage 1
 adding git repository
 stage 2 
 mvn clean
+#####################################
 
+"I am testing a merging concept"
+
+#####################################
